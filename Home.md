@@ -4,6 +4,6 @@
 
 Visual Studio 2019 basic code
 
-![eemagine include files](https://github.com/evraplatform/XEM-dataset/blob/main/Xsens.png?raw=true)
+![eemagine include files](https://github.com/evraplatform/eeg/blob/main/include-eemagine.zip)
 ![eemagine libx86 files](https://github.com/evraplatform/XEM-dataset/blob/main/Xsens.png?raw=true)
 ![eemagine libx64 files](https://github.com/evraplatform/XEM-dataset/blob/main/Xsens.png?raw=true)
